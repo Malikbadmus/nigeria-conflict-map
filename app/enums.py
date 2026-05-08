@@ -8,3 +8,13 @@ class IncidentType(str, Enum):
     COMMUNAL_CLASH = "communal_clash"
     BANDITRY = "banditry"
     OTHER = "other"
+    
+class LocationType(str, Enum):
+    TOWN        = "town"
+    VILLAGE     = "village"
+    DISTRICT    = "district"
+    JUNCTION    = "junction"
+    ROAD        = "road"
+    HIGHWAY     = "highway"
+    CORRIDOR    = "corridor"
+    OTHER       = "other"
